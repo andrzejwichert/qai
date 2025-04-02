@@ -10,8 +10,11 @@ Qiskit is an open-source software development kit (SDK) for working with quantum
 You can find installation instruction for qiskit at the site:
  https://qiskit.org/documentation/getting_started.html
 
-## For Qiskit version 1.x go to the directory https://github.com/andrzejwichert/qai_1
+## For Qiskit version 1.x go to the directory 
+https://github.com/andrzejwichert/qai_1
 
+## For Qiskit version 2.x go to the directory 
+https://github.com/andrzejwichert/qai2
 
 For better dependency management, consider using a virtual environments using conda
 
